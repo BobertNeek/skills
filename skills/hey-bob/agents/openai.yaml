@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hey Bob"
+  short_description: "Wake Codex with a local voice phrase"
+  default_prompt: "Check my wake listener with $hey-bob."

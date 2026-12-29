@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roku Control"
+  short_description: "Control Roku and Plex playback"
+  default_prompt: "Use $roku-control for this playback request."
