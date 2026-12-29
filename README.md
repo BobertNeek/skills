@@ -1,6 +1,6 @@
 # BobertNeek's agent skills
 
-Install individual skills for 3D modeling, Windows automation, writing and project work. Each folder under [skills](skills) contains an entry point called `SKILL.md` and the scripts or references it needs.
+Install individual skills for 3D modeling, interactive HTML and project work. [Download all six skills](https://github.com/BobertNeek/skills/releases/latest/download/skills.zip) or choose one below. Each folder under [skills](skills) contains an entry point called `SKILL.md` and the scripts or references it needs.
 
 ## Sheet to 3D
 
@@ -49,17 +49,7 @@ This works best for compact, connected objects. The result is one static shell. 
 | [blender-character](skills/blender-character) | Plan characters and check silhouettes, poses and deformation with a four-view Blender review script. |
 | [ferracotta-use](skills/ferracotta-use) | Create and edit creatures with the [Ferracotta](https://github.com/BobertNeek/Ferracotta) CLI. |
 | [html-artifacts](skills/html-artifacts) | Build interactive documents and editors that work offline. |
-| [unslop](skills/unslop) | Edit formulaic prose while preserving voice and uncertainty. |
 | [deep-planning](skills/deep-planning) | Compare designs against evidence, costs and recovery options. |
-| [graphify](skills/graphify) | Query an existing code graph through the A-Life project wrappers. |
 | [weight-space-workbench](skills/weight-space-workbench) | Inspect and test N2048 brain recipes with the A-Life workbench. |
-| [windows-computer-use](skills/windows-computer-use) | Build a native Windows UI Automation CLI from source with the .NET 10 SDK. |
-| [local-computer-use](skills/local-computer-use) | Operate desktop apps through the host's existing UI tools. |
-| [local-browser-automation](skills/local-browser-automation) | Work in an existing browser session using the host's browser client. |
-| [organize-desktop](skills/organize-desktop) | Apply a three-monitor Windows icon layout. Check the fixed geometry before using `-Apply`. |
-| [hey-bob](skills/hey-bob) | Manage an opt-in local wake phrase for Codex voice on Windows. The install action adds a login task. |
-| [roku-control](skills/roku-control) | Discover and control a local Roku and check playback state. |
-
-The desktop and browser guides rely on the host's existing permissions and tools. Review scripts before running them. The native helper can send input and capture windows. The wake listener uses a microphone. Neither starts when you download this collection.
 
 Project-specific skills are snapshots from [A-Life](https://github.com/BobertNeek/A-Life/tree/a1f3a699bc1c30b4befabb88a5c1b9840cce14d9/.codex/skills) and [Ferracotta](https://github.com/BobertNeek/Ferracotta/tree/8d40a997653a9cd9780865d67740e3ff4ea94aa3/crates/ferracotta/skills/ferracotta-use). Use the matching project for its tools and data. Ferracotta's license files are included with its skill.
