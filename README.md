@@ -4,9 +4,11 @@ Install individual skills for 3D modeling, interactive HTML and project work. [D
 
 ## Sheet to 3D
 
-![Blender render of a reconstructed ceramic fox from three angles](skills/sheet-to-3d/examples/fox.jpg)
+![Four views of a blue and gold owl on the left and its reconstructed 3D model rendered in Blender on the right](skills/sheet-to-3d/examples/owl.jpg)
 
-[See the four-view input](skills/sheet-to-3d/examples/fox-sheet.png) · [Download the skill](https://github.com/BobertNeek/skills/releases/latest/download/sheet-to-3d.zip) · [Read the skill](skills/sheet-to-3d/SKILL.md)
+[See the four-view input](skills/sheet-to-3d/examples/owl-sheet.png) · [Three-angle preview](skills/sheet-to-3d/examples/owl-views.jpg) · [Download the skill](https://github.com/BobertNeek/skills/releases/latest/download/sheet-to-3d.zip) · [Read the skill](skills/sheet-to-3d/SKILL.md)
+
+The example pairs the original image sheet with a studio render of the 12,000-triangle GLB. The three-angle preview shows the default Blender output.
 
 Ask for a model in a thread that has a built-in image tool, or supply your own images. The agent requests one sheet, then a local script reconstructs the geometry, creates UVs, bakes a texture and checks the exported GLB. Blender can also save an editable scene and a three-angle preview in the background.
 
@@ -22,14 +24,14 @@ npx skills add BobertNeek/skills --skill sheet-to-3d -a codex
 
 Replace `codex` with `antigravity` or use `npx skills add BobertNeek/skills --list` to browse. For manual installation, copy the desired folder into your agent's skills directory. Keep the folder name and its contents together. Start a fresh session.
 
-> Use $sheet-to-3d to make a little ceramic fox. Give me the GLB and a Blender preview.
+> Use $sheet-to-3d to make a midnight-blue owl with gold details and teal wings. Give me the GLB and a Blender preview.
 
 ### Try it without generating an image
 
 From the root of this repository, run the example with a fresh output name.
 
 ```sh
-uv run --script skills/sheet-to-3d/scripts/build.py skills/sheet-to-3d/examples/fox-sheet.png -o output/fox.glb
+uv run --script skills/sheet-to-3d/scripts/build.py skills/sheet-to-3d/examples/owl-sheet.png -o output/owl.glb --texture 2048
 ```
 
 Add `--blend` to get a packed Blender scene and JPEG preview. Use Blender on PATH or set `BLENDER_EXE` to the executable. The example was tested with Blender 5.2.1. A JSON report beside the GLB records the mesh checks and any warnings.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Sheet to 3D"
   short_description: "Turn subscription image sheets into textured GLBs"
-  default_prompt: "Use $sheet-to-3d to make a textured 3D model of a ceramic fox."
+  default_prompt: "Use $sheet-to-3d to make a textured 3D model of a midnight-blue owl with gold details and teal wings."
