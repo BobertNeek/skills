@@ -44,6 +44,19 @@ A square sheet or four separate files in that order will work. Use a transparent
 
 This works best for compact, connected objects. The result is one static shell. The opposite side borrows the profile texture. Recesses can appear painted on, thin parts can disappear, and handles can fuse into the body. The skill does not rig characters.
 
+### Sheet to 3D vs. Blender Python
+
+Astra and Neon each made a curved horn, a leaf-shaped ear and a three-toed paw twice. One workflow used a generated sheet per part. The other used a single Blender Python script for all three parts.
+
+| Agent | Sheet prompts and commands | Blender script and command | Fewer text tokens with sheets |
+| --- | ---: | ---: | ---: |
+| Astra | 419 | 958 | 56.3% |
+| Neon | 699 | 6,819 | 89.7% |
+
+These counts cover the text needed to generate the final three models. They exclude image generation, reasoning, retries and verification, so they can't establish total cost savings. Counting one read of the tested skill adds 352 tokens per batch and reduces the savings to **19.5% for Astra** and **84.6% for Neon**.
+
+The sheets captured more surface detail. Blender produced cleaner horn bands, deeper ear recesses and distinct claws in smaller files. [Compare all 12 models from two angles and see how the tokens were counted](docs/sheet-to-3d/README.md).
+
 ## Other skills
 
 | Skill | What it does |
