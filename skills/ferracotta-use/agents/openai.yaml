@@ -1,3 +1,4 @@
 interface:
-  display_name: "Ferracotta"
+  display_name: "Create and Rig Ferracotta Creatures"
   short_description: "Edit, render and verify Ferracotta creatures"
+  default_prompt: "Use $ferracotta-use to edit this creature and verify its poses and saved project."

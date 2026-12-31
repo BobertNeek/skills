@@ -1,6 +1,6 @@
 # BobertNeek's agent skills
 
-Install individual skills for 3D modeling, interactive HTML and project work. [Download all six skills](https://github.com/BobertNeek/skills/releases/latest/download/skills.zip) or choose one below. Each folder under [skills](skills) contains an entry point called `SKILL.md` and the scripts or references it needs.
+Install individual skills for 3D modeling, interactive HTML and project work. [Download the current collection](https://github.com/BobertNeek/skills/archive/refs/heads/main.zip) or choose one below. Each folder under [skills](skills) contains an entry point called `SKILL.md` and the scripts or references it needs.
 
 ## Sheet to 3D
 
@@ -62,9 +62,9 @@ The sheets captured more surface detail. Blender produced cleaner horn bands, de
 | Skill | What it does |
 | --- | --- |
 | [blender-character](skills/blender-character) | Plan characters and check silhouettes, poses and deformation with a four-view Blender review script. |
-| [ferracotta-use](skills/ferracotta-use) | Create and edit creatures with the [Ferracotta](https://github.com/BobertNeek/Ferracotta) CLI. |
+| [ferracotta-use](skills/ferracotta-use) | Create, rig and animate creatures with the [Ferracotta](https://github.com/BobertNeek/Ferracotta) CLI. |
 | [html-artifacts](skills/html-artifacts) | Build interactive documents and editors that work offline. |
-| [deep-planning](skills/deep-planning) | Compare designs against evidence, costs and recovery options. |
-| [weight-space-workbench](skills/weight-space-workbench) | Inspect and test N2048 brain recipes with the A-Life workbench. |
+| [deep-planning](skills/deep-planning) | Break design fixation by posing a problem to a fresh agent in another field. Translate its answers into a concrete plan. [Original v1.0.0](https://clawhub.ai/bobertneek/skills/deep-planning-skill) |
+| [weight-space-workbench](skills/weight-space-workbench) | Trace N2048 decisions, edit neural circuits and compare behavior with a verified baseline. |
 
-Project-specific skills are snapshots from [A-Life](https://github.com/BobertNeek/A-Life/tree/a1f3a699bc1c30b4befabb88a5c1b9840cce14d9/.codex/skills) and [Ferracotta](https://github.com/BobertNeek/Ferracotta/tree/8d40a997653a9cd9780865d67740e3ff4ea94aa3/crates/ferracotta/skills/ferracotta-use). Use the matching project for its tools and data. Ferracotta's license files are included with its skill.
+Project-specific skills are snapshots from [A-Life](https://github.com/BobertNeek/A-Life/tree/e19ad8b50e6b9eabddc9c435afffb55d19cb9e49/.codex/skills) and [Ferracotta](https://github.com/BobertNeek/Ferracotta/tree/ea992e49a631c368c823a17211bbae80806f9269/crates/ferracotta/skills/ferracotta-use). Use the matching project for its tools and data. Ferracotta's license files are included with its skill.

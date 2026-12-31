@@ -1,5 +1,5 @@
 interface:
-  display_name: "Blender Characters"
+  display_name: "Model and Rig Blender Characters"
   short_description: "Model expressive characters with visual checks"
   default_prompt: "Use $blender-character with these references."
 policy:
